@@ -145,6 +145,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:va
     <nav class="menu">
       <a class="hide" href="./" data-i="home">Главная</a>
       <a class="on" href="forum.html" data-i="forum">Форум</a>
+      <a id="partners" href="ru/partners.html" data-i="pa">Партнёрство</a>
     </nav>
     <div class="lang"><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
   </div>
@@ -200,7 +201,7 @@ how:'How to write',howt:'Anyone can read. Only LVS members can write, start topi
 tg:'Open in Telegram',dl:'Download the app',ask:'Ask the administration',
 askt:'A question or complaint can go straight to the administration: in the app, Help → Write to the administration. The answer arrives there.',
 rules:'Rules',r1:'Stay on topic and respect others.',r2:'Never post keys, codes or personal data.',r3:'The administration never messages you first.',
-ch:'Telegram channel'};
+ch:'Telegram channel',pa:'Partners'};
 const WORDS={
 ru:{all:'Все',general:'Общее',questions:'Вопросы',tasks:'Задания',ideas:'Идеи',loading:'Загрузка…',
 failed:'Форум сейчас недоступен. Попробуйте позже.',none:'Тем пока нет. Первую можно создать в приложении.',more:'Показать ещё',
@@ -389,6 +390,7 @@ function apply(){
   document.querySelectorAll('[data-i]').forEach(e=>{const v=d[e.dataset.i];if(v!==undefined)e.textContent=v});
   document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('on',b.dataset.lang===lang));
   document.documentElement.lang=lang;
+  document.getElementById('partners').href=lang==='en'?'partners.html':'ru/partners.html';
   document.title=lang==='en'?'LVS Forum':'Форум LVS';
 }
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;store.set('lvs_lang',lang);apply();topics=[];route()});

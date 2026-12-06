@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LVS Network — Partners</title>
+<meta name="description" content="The LVS partner program for communities, bloggers and businesses: bring people with your link or the LVS bot in your group and get a share of the LVS commission.">
+<meta property="og:title" content="LVS — Partners">
+<meta property="og:description" content="Bring people to LVS and get a share of the commission. The LVS bot for your group and an API for your bot.">
+<meta property="og:image" content="https://lvs.network/img/hero-worker.webp">
+<meta property="og:url" content="https://lvs.network/partners.html">
+<link rel="canonical" href="https://lvs.network/partners.html">
+<link rel="alternate" hreflang="en" href="https://lvs.network/partners.html">
+<link rel="alternate" hreflang="ru" href="https://lvs.network/ru/partners.html">
+<link rel="alternate" hreflang="x-default" href="https://lvs.network/partners.html">
+<script id="route">
+// Each language has its own address: English here, Russian at /ru/partners.html.
+(function(){var q=(location.search.match(/[?&]lang=(ru|en)/)||[])[1],s=null;try{s=localStorage.getItem('lvs_lang')}catch(e){}
+if((q||s||(/^(ru|uk|be|kk)/i.test(navigator.language||'')?'ru':'en'))==='ru')location.replace('/ru/partners.html'+location.hash)})();
+</script>
+<meta name="theme-color" content="#050913">
+<link rel="icon" href="/img/orbit.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{
+  --bg:#050913;--bg2:#0a1122;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);
+  --tx:#fff;--tx2:rgba(255,255,255,.78);--tx3:rgba(255,255,255,.55);
+  --blue:#5B8CFF;--cyan:#38D0FF;--mint:#31D6A3;--gold:#E2B86A;--violet:#7B6BFF;--orange:#FFA54B;--red:#FF6B7A;
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+main{overflow-x:clip}
+
+/* живой фон */
+.sky{position:fixed;inset:0;z-index:-2;overflow:hidden;background:
+  radial-gradient(1200px 700px at 78% -10%,rgba(91,140,255,.22),transparent 60%),
+  radial-gradient(900px 600px at 0% 30%,rgba(123,107,255,.16),transparent 60%),
+  radial-gradient(800px 600px at 60% 110%,rgba(49,214,163,.10),transparent 60%),var(--bg)}
+.sky::before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg at 60% 40%,transparent 0 40%,rgba(91,140,255,.10) 50%,transparent 60% 100%);animation:spin 40s linear infinite}
+.sky::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 70%);opacity:.45}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* шапка */
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(5,9,19,.6);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:-.03em}
+.brand img{width:36px;height:36px;animation:spin 30s linear infinite}
+.by{display:flex;align-items:center;gap:7px;padding-left:14px;border-left:1px solid var(--line2);color:var(--tx3);font-size:13px;font-weight:700}
+.by:hover{color:#fff}
+.by img{width:20px;height:20px}
+.menu{display:flex;gap:24px;margin-left:auto;font-size:15px;font-weight:600;color:var(--tx2)}
+.menu a:hover,.menu a.on{color:#fff}
+.lang{display:flex;border:1px solid var(--line2);border-radius:999px;overflow:hidden;font-size:13px;font-weight:700}
+.lang button{all:unset;padding:7px 12px;color:var(--tx3);cursor:pointer}
+.lang button.on{background:rgba(255,255,255,.12);color:#fff}
+.burger{all:unset;display:none;cursor:pointer;width:40px;height:40px;border-radius:12px;border:1px solid var(--line2);place-items:center}
+.burger svg{width:20px;height:20px}
+.mob{display:none;flex-direction:column;padding:8px 24px 18px;border-top:1px solid var(--line)}
+.mob a{padding:12px 0;font-weight:700;color:var(--tx2);border-bottom:1px solid var(--line)}
+.mob a.on{color:#fff}
+header.open .mob{display:flex}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 24px;border-radius:16px;font-weight:800;font-size:16px;white-space:nowrap;transition:transform .2s,box-shadow .2s,background .2s,opacity .2s;cursor:pointer;border:0}
+.btn.pri{background:linear-gradient(135deg,#3D7BFF,#5B8CFF 45%,#38D0FF);box-shadow:0 12px 40px -10px rgba(61,123,255,.8)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 18px 50px -12px rgba(61,123,255,.95)}
+.btn.sec{background:rgba(255,255,255,.07);border:1px solid var(--line2)}
+.btn.sec:hover{background:rgba(255,255,255,.12)}
+.btn.sm{height:42px;padding:0 18px;border-radius:12px;font-size:14px}
+.btn:disabled{opacity:.45;cursor:default;transform:none;box-shadow:none}
+
+/* первый экран */
+.phero{padding:76px 0 24px;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(255,255,255,.04);font-size:13px;font-weight:700;color:var(--tx2)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--mint);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(49,214,163,.7)}70%{box-shadow:0 0 0 10px rgba(49,214,163,0)}100%{box-shadow:0 0 0 0 rgba(49,214,163,0)}}
+h1{font-size:clamp(36px,4.4vw,64px);line-height:1.06;letter-spacing:-.045em;font-weight:900;margin:22px 0}
+.g{background:linear-gradient(100deg,#fff 0%,#BFD3FF 30%,var(--gold) 70%,#FFE2A8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:20px;line-height:1.55;color:var(--tx2);max-width:720px;margin-inline:auto}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:36px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:64px;text-align:left}
+.tile{padding:28px}
+.tile b{display:inline-block;font-size:46px;line-height:1;font-weight:900;letter-spacing:-.03em;margin-bottom:16px}
+.tile .g{background-image:linear-gradient(100deg,var(--gold),#FFE2A8)}
+.tile span{display:block;color:var(--tx2);line-height:1.55;font-size:16px}
+
+/* секции */
+section{padding:96px 0}
+.sec-h{max-width:740px;margin-bottom:40px}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.035em;font-weight:900}
+.panel{border-radius:var(--r);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid var(--line)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.steps::before{content:"";position:absolute;top:58px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,rgba(91,140,255,.6),rgba(226,184,106,.6),rgba(49,214,163,.6),transparent)}
+.step{position:relative;padding:28px;transition:transform .3s,border-color .3s}
+.step:hover{transform:translateY(-6px);border-color:var(--line2)}
+.num{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;font-size:24px;font-weight:900;margin-bottom:22px;background:var(--bg2);border:1px solid var(--line2)}
+.step:nth-child(1) .num{color:var(--blue);box-shadow:0 0 30px -6px rgba(91,140,255,.7)}
+.step:nth-child(2) .num{color:var(--gold);box-shadow:0 0 30px -6px rgba(226,184,106,.7)}
+.step:nth-child(3) .num{color:var(--mint);box-shadow:0 0 30px -6px rgba(49,214,163,.7)}
+.step h3{font-size:24px;letter-spacing:-.02em;margin-bottom:10px}
+.step p{color:var(--tx2);line-height:1.6;font-size:16px}
+.step p a{color:#fff;text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.f{padding:28px;transition:transform .3s,border-color .3s}
+.f:hover{transform:translateY(-4px);border-color:var(--line2)}
+.ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:20px;border:1px solid var(--line2);background:rgba(255,255,255,.04)}
+.ic svg{width:26px;height:26px}
+.f h3{font-size:20px;letter-spacing:-.02em;margin-bottom:10px}
+.f p{color:var(--tx2);line-height:1.6;font-size:15.5px}
+.c-gold{color:var(--gold)}.c-mint{color:var(--mint)}.c-cyan{color:var(--cyan)}
+
+.terms{padding:36px 40px}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
+.list li{display:flex;gap:12px;color:var(--tx2);line-height:1.55;font-size:16px}
+.list li svg{margin-top:3px}
+.chk{width:16px;height:16px;color:var(--mint);flex:none}
+
+/* связаться */
+.contact{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:22px;align-items:start}
+.form{padding:32px;position:relative}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.fl{display:block;color:var(--tx3);font-size:13px;font-weight:700;margin:18px 0 8px}
+.form>.fl:first-child{margin-top:0}
+.field{width:100%;height:50px;border-radius:14px;border:1px solid var(--line2);background:rgba(5,9,19,.55);padding:0 16px;font-size:16px;outline:none;transition:border-color .2s}
+.field:focus{border-color:var(--blue)}
+.field::placeholder{color:var(--tx3)}
+textarea.field{display:block;height:140px;padding:14px 16px;line-height:1.5;resize:vertical}
+fieldset{border:0;min-width:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.opt span{display:inline-flex;align-items:center;height:42px;padding:0 18px;border-radius:12px;font-weight:800;font-size:14px;white-space:nowrap;cursor:pointer;color:var(--tx2);background:rgba(255,255,255,.07);border:1px solid var(--line2);transition:background .2s}
+.opt span:hover{background:rgba(255,255,255,.12)}
+.opt input:checked+span{color:#fff;border-color:transparent;background:linear-gradient(135deg,#3D7BFF,#5B8CFF 45%,#38D0FF)}
+.opt input:focus-visible+span{outline:2px solid var(--cyan);outline-offset:2px}
+.fn{margin-top:10px;color:var(--tx3);font-size:14px;line-height:1.55}
+.send{margin-top:22px}
+.msg{margin-top:14px;font-size:15px;font-weight:600;line-height:1.5}
+.msg:empty{display:none}
+.msg.ok{color:var(--mint)}.msg.err{color:var(--red)}
+.hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.ways{display:flex;flex-direction:column;gap:12px}
+.way{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;transition:border-color .2s}
+a.way:hover{border-color:var(--line2)}
+.way>span{min-width:0}
+.way small{display:block;color:var(--tx3);font-size:13px;font-weight:700;margin-bottom:4px}
+.way b{display:block;font-size:16px;font-weight:700;overflow-wrap:anywhere}
+.act{all:unset;flex:none;color:var(--cyan);font-size:14px;font-weight:800;cursor:pointer}
+button.act:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+
+footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-bottom:16px}
+.foot a{display:block;color:var(--tx2);padding:5px 0;font-size:15px}
+.foot a:hover{color:#fff}
+.foot .about{color:var(--tx3);line-height:1.6;font-size:14.5px;margin-top:14px;max-width:340px}
+.copy{margin-top:40px;color:var(--tx3);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* The Russian menu is longer: below this width it folds into the menu button, so no item breaks onto two lines. */
+@media(max-width:1299px) and (min-width:1101px){html[lang=ru] .menu{display:none}html[lang=ru] .burger{display:grid}html[lang=ru] .lang{margin-left:auto}}
+@media(max-width:1100px){
+  .menu{display:none}.burger{display:grid}
+  .steps,.feat{grid-template-columns:1fr 1fr}.steps::before{display:none}
+  .contact{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:800px){
+  .tiles{grid-template-columns:1fr;margin-top:48px}
+  .list{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .by span{display:none}
+  .nav{gap:14px}
+  .nav .btn{display:none}
+  .phero{padding:48px 0 8px}
+  .lead{font-size:18px}
+  .steps,.feat,.foot,.two{grid-template-columns:1fr}
+  section{padding:72px 0}
+  .terms,.form{padding:24px 20px}
+  .cta .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="sky"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="chk" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="/img/orbit.webp" alt="">LVS</a>
+    <a class="by" href="https://vovan1980.github.io/IBITILabs/" target="_blank" rel="noopener"><img src="/img/ibiti.webp" alt=""><span>IBITI Labs</span></a>
+    <nav class="menu">
+      <a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#money">Money</a><a href="/#safety">Safety</a><a href="/#faq">FAQ</a><a class="on" href="/partners.html" aria-current="page">Partners</a><a href="/forum.html">Forum</a>
+    </nav>
+    <div class="lang"><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+    <a class="btn pri sm" href="/#download">Download</a>
+    <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="mob">
+    <a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#money">Money</a><a href="/#safety">Safety</a><a href="/#download">Download</a><a href="/#faq">FAQ</a><a class="on" href="/partners.html" aria-current="page">Partners</a><a href="/forum.html">Forum</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap phero">
+    <span class="kicker"><i></i><span>Partner program</span></span>
+    <h1>Bring people to LVS —<br><span class="g">get a share of the commission</span></h1>
+    <p class="lead">For communities, bloggers and businesses. Share your link or add the LVS bot to your group — and get a share from the tasks of the people you brought.</p>
+    <div class="cta">
+      <a class="btn pri" href="#contact">Become a partner</a>
+      <a class="btn sec" href="#dev">For developers</a>
+    </div>
+    <div class="tiles">
+      <div class="tile panel reveal"><b class="g">%</b><span>a share of the LVS commission on the tasks of your requesters</span></div>
+      <div class="tile panel reveal" style="transition-delay:.08s"><b class="g">BON</b><span>a bonus for everyone who signs up with your link</span></div>
+      <div class="tile panel reveal" style="transition-delay:.16s"><b class="g">API</b><span>the LVS bot for your group and a key for your own bot</span></div>
+    </div>
+  </div>
+
+  <!-- как это работает -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-h reveal"><h2>How it works</h2></div>
+      <div class="steps">
+        <div class="step panel reveal"><div class="num">1</div><h3>Get your link</h3>
+          <p>Confirm your number in the <a href="https://t.me/LVSNetworkBot" target="_blank" rel="noopener">@LVSNetworkBot</a> bot — your link is in the app: Profile → “Referral”.</p></div>
+        <div class="step panel reveal" style="transition-delay:.12s"><div class="num">2</div><h3>Bring people</h3>
+          <p>Share your link or add the LVS bot to your group or channel: it posts tasks from your region with your link.</p></div>
+        <div class="step panel reveal" style="transition-delay:.24s"><div class="num">3</div><h3>Get your share</h3>
+          <p>A BON bonus for every sign-up and a share of the LVS commission on completed tasks of your requesters.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- инструменты -->
+  <section id="dev">
+    <div class="wrap">
+      <div class="sec-h reveal"><h2>Tools</h2></div>
+      <div class="feat">
+        <div class="f panel reveal"><div class="ic c-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13v1M15 13v1M10 17h4"/></svg></div>
+          <h3>The LVS bot in your group</h3><p>New tasks from the region you choose and LVS news. You choose the region and how often.</p></div>
+        <div class="f panel reveal" style="transition-delay:.08s"><div class="ic c-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg></div>
+          <h3>An API for your bot</h3><p>Tasks of the region and who came through your tags. The key is in the bot: the /api command.</p></div>
+        <div class="f panel reveal" style="transition-delay:.16s"><div class="ic c-mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M7 17v-6M12 17V5M17 17v-9"/></svg></div>
+          <h3>“For partners” in the app</h3><p>Settings → “For partners”: the terms, your API key, your groups with the bot.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- условия -->
+  <section id="terms">
+    <div class="wrap">
+      <div class="sec-h reveal"><h2>Terms</h2></div>
+      <div class="terms panel reveal">
+        <ul class="list">
+          <li><svg class="chk"><use href="#chk"/></svg><span>Any LVS member with a confirmed number can become a partner.</span></li>
+          <li><svg class="chk"><use href="#chk"/></svg><span>Only people who signed up count: those who confirmed their number through your link.</span></li>
+          <li><svg class="chk"><use href="#chk"/></svg><span>Each person has one inviter — for good.</span></li>
+          <li><svg class="chk"><use href="#chk"/></svg><span>The share comes out of the LVS commission, not out of users’ money.</span></li>
+          <li><svg class="chk"><use href="#chk"/></svg><span>The share is paid only on completed tasks of the requesters you invited.</span></li>
+          <li><svg class="chk"><use href="#chk"/></svg><span>The size of the share is agreed individually.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- связаться -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-h reveal"><h2>Contact us</h2></div>
+      <div class="contact">
+        <form class="form panel reveal" id="pform">
+          <label class="fl" for="f-key">Your public key from your LVS profile</label>
+          <input class="field" id="f-key" name="key" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Profile → “Copy public key”">
+          <div class="two">
+            <div><label class="fl" for="f-name">Name or organisation</label><input class="field" id="f-name" name="name" required maxlength="120" autocomplete="name" placeholder="Your name or community"></div>
+            <div><label class="fl" for="f-comm">Your community or website (optional)</label><input class="field" id="f-comm" name="community" maxlength="200" autocomplete="url" placeholder="t.me/… or a link"></div>
+          </div>
+          <label class="fl" for="f-msg">Message</label>
+          <textarea class="field" id="f-msg" name="message" required maxlength="3000" placeholder="Tell us about yourself and how you want to work with LVS"></textarea>
+          <fieldset>
+            <legend class="fl">Where to reply</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="reply" value="app" checked><span>In the LVS app</span></label>
+              <label class="opt"><input type="radio" name="reply" value="telegram"><span>In Telegram</span></label>
+              <label class="opt"><input type="radio" name="reply" value="email"><span>By email</span></label>
+            </div>
+          </fieldset>
+          <div id="f-mailrow" hidden>
+            <label class="fl" for="f-mail">The email of your LVS account</label>
+            <input class="field" id="f-mail" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+          </div>
+          <p class="fn">“In Telegram” — the one you used to confirm your number. “By email” — to the email of your LVS account.</p>
+          <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="send"><button class="btn pri" type="submit" disabled>Send</button></div>
+          <p class="msg" id="f-status" role="status" aria-live="polite"></p>
+          <p class="fn">Only LVS members can write.</p>
+        </form>
+        <div class="ways reveal" style="transition-delay:.12s">
+          <div class="way panel"><span><small>Email</small><b><a href="mailto:info@ibiticoin.com">info@ibiticoin.com</a></b></span><button class="act" type="button" data-copy="info@ibiticoin.com">Copy</button></div>
+          <a class="way panel" href="https://x.com/IBITILabs" target="_blank" rel="noopener"><span><small>X</small><b>@IBITILabs</b></span><span class="act">Open</span></a>
+          <a class="way panel" href="https://t.me/LVS_official" target="_blank" rel="noopener"><span><small>LVS channel</small><b>@LVS_official</b></span><span class="act">Open</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="/" style="padding:0"><img src="/img/orbit.webp" alt="">LVS</a>
+        <p class="about">Living Value System — tasks nearby, paid for proven results. A project by IBITI Labs.</p></div>
+      <div><h4>Product</h4><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#money">Money</a><a href="/#download">Download</a></div>
+      <div><h4>Community</h4><a href="https://t.me/LVS_official" target="_blank" rel="noopener">Telegram channel</a><a href="https://t.me/LVSNetworkBot" target="_blank" rel="noopener">@LVSNetworkBot</a><a href="/forum.html">Forum</a><a href="https://github.com/VOVAN1980/lvs-core" target="_blank" rel="noopener">GitHub</a><a href="https://vovan1980.github.io/IBITILabs/" target="_blank" rel="noopener">IBITI Labs</a></div>
+      <div><h4>Help</h4><a href="mailto:support@lvs.network">support@lvs.network</a><a href="https://app.lvs.network/terms.html" data-lnk="terms">Terms of Use</a><a href="https://app.lvs.network/privacy.html" data-lnk="privacy">Privacy</a></div>
+    </div>
+    <div class="copy"><span>© 2025–2026 LVS</span><span>The administration never messages you first.</span></div>
+  </div>
+</footer>
+
+<script>
+// The language is the page itself: English here, Russian at /ru/partners.html.
+const lang=document.documentElement.lang==='ru'?'ru':'en';
+const T={
+  sent:{app:'Message sent. The answer will come to the LVS app.',telegram:'Message sent. The answer will come to your Telegram.',email:'Message sent. The answer will come to your email.'},
+  err:{unknown_key:'There is no such key in LVS. Copy it in the app: Profile → “Copy public key”.',
+    email_mismatch:'This email does not match the email of your LVS account.',
+    no_telegram:'No Telegram is linked to your account. Confirm your number through the @LVSNetworkBot bot or choose another option.',
+    too_many:'Too many messages. Please try again later.'},
+  fail:'Could not send. Check your connection and try again.',
+  copied:'Copied'};
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('on',b.dataset.lang===lang);b.onclick=()=>{store.set('lvs_lang',b.dataset.lang);if(b.dataset.lang!==lang)location.href=(b.dataset.lang==='ru'?'/ru/partners.html':'/partners.html')+location.hash}});
+document.querySelectorAll('[data-lnk]').forEach(a=>a.href='https://app.lvs.network/'+a.dataset.lnk+'.html?lang='+lang);
+const hdr=document.querySelector('header');
+document.querySelector('.burger').onclick=()=>hdr.classList.toggle('open');
+document.querySelectorAll('.mob a').forEach(a=>a.onclick=()=>hdr.classList.remove('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Copy the email address.
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{
+  const t=b.dataset.copy;let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){
+    const x=document.createElement('textarea');x.value=t;x.setAttribute('readonly','');x.style.cssText='position:fixed;opacity:0';
+    document.body.append(x);x.select();try{ok=document.execCommand('copy')}catch(e2){}x.remove()}
+  if(ok){const o=b.dataset.label||(b.dataset.label=b.textContent);b.textContent=T.copied;clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=o,1600)}
+  else{const r=document.createRange();r.selectNodeContents(b.parentElement.querySelector('b'));getSelection().removeAllRanges();getSelection().addRange(r)}
+});
+
+// Contact form: only LVS members, the server checks the key and where to reply.
+const API='https://api.lvs.network/auth/support/site';
+const form=document.getElementById('pform'),el=form.elements,sendBtn=form.querySelector('[type=submit]');
+const mailRow=document.getElementById('f-mailrow'),status=document.getElementById('f-status');
+let busy=false;
+const val=n=>el[n].value.trim();
+const way=()=>el.reply.value||'app';
+const ready=()=>!!(val('key')&&val('name')&&val('message')&&(way()!=='email'||val('email')));
+function update(){const m=way()==='email';mailRow.hidden=!m;el.email.required=m;sendBtn.disabled=busy||!ready()}
+function say(text,kind){status.textContent=text;status.className='msg'+(kind?' '+kind:'')}
+form.addEventListener('input',update);form.addEventListener('change',update);
+form.addEventListener('submit',async ev=>{
+  ev.preventDefault();if(busy||!ready())return;
+  const r=way(),body={key:val('key'),name:val('name'),community:val('community'),message:val('message'),reply:r,website:el.website.value};
+  if(r==='email')body.email=val('email');
+  busy=true;update();say('');
+  let text=T.fail,ok=false;
+  try{
+    const res=await fetch(API,{method:'POST',headers:{'content-type':'application/json',accept:'application/json'},body:JSON.stringify(body)});
+    let j=null;try{j=await res.json()}catch(e){}
+    if(res.ok&&j&&typeof j==='object'&&'ticket' in j){ok=true;text=T.sent[r]}
+    else if(j&&typeof j.error==='string'&&Object.prototype.hasOwnProperty.call(T.err,j.error))text=T.err[j.error];
+  }catch(e){}
+  busy=false;
+  if(ok)form.reset();
+  update();say(text,ok?'ok':'err');
+});
+update();
+</script>
+</body>
+</html>

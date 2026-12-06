@@ -234,6 +234,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 
+/* The Russian menu is longer: below this width it folds into the menu button, so no item breaks onto two lines. */
+@media(max-width:1299px) and (min-width:1101px){html[lang=ru] .menu{display:none}html[lang=ru] .burger{display:grid}html[lang=ru] .lang{margin-left:auto}}
 @media(max-width:1100px){
   .menu{display:none}.burger{display:grid}
   .hero{grid-template-columns:1fr;gap:16px;padding:48px 0 64px;min-height:0}
@@ -277,14 +279,14 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
     <a class="brand" href="#top"><img src="/img/orbit.webp" alt="">LVS</a>
     <a class="by" href="https://vovan1980.github.io/IBITILabs/" target="_blank" rel="noopener"><img src="/img/ibiti.webp" alt=""><span>IBITI Labs</span></a>
     <nav class="menu">
-      <a href="#how" data-i="m1">Как это работает</a><a href="#features" data-i="m2">Возможности</a><a href="#money" data-i="m3">Деньги</a><a href="#safety" data-i="m4">Безопасность</a><a href="#faq" data-i="m5">Вопросы</a><a href="/forum.html" data-i="fo">Форум</a>
+      <a href="#how" data-i="m1">Как это работает</a><a href="#features" data-i="m2">Возможности</a><a href="#money" data-i="m3">Деньги</a><a href="#safety" data-i="m4">Безопасность</a><a href="#faq" data-i="m5">Вопросы</a><a href="/ru/partners.html" data-i="pa">Партнёрство</a><a href="/forum.html" data-i="fo">Форум</a>
     </nav>
     <div class="lang"><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
     <a class="btn pri sm" href="#download" data-i="dl">Скачать</a>
     <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <nav class="mob">
-    <a href="#how" data-i="m1">Как это работает</a><a href="#features" data-i="m2">Возможности</a><a href="#money" data-i="m3">Деньги</a><a href="#safety" data-i="m4">Безопасность</a><a href="#download" data-i="dl">Скачать</a><a href="#faq" data-i="m5">Вопросы</a><a href="/forum.html" data-i="fo">Форум</a>
+    <a href="#how" data-i="m1">Как это работает</a><a href="#features" data-i="m2">Возможности</a><a href="#money" data-i="m3">Деньги</a><a href="#safety" data-i="m4">Безопасность</a><a href="#download" data-i="dl">Скачать</a><a href="#faq" data-i="m5">Вопросы</a><a href="/ru/partners.html" data-i="pa">Партнёрство</a><a href="/forum.html" data-i="fo">Форум</a>
   </nav>
 </header>
 
