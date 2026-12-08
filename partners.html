@@ -376,7 +376,9 @@ const way=()=>el.reply.value||'app';
 const ready=()=>!!(val('key')&&val('name')&&val('message')&&(way()!=='email'||val('email')));
 function update(){const m=way()==='email';mailRow.hidden=!m;el.email.required=m;sendBtn.disabled=busy||!ready()}
 function say(text,kind){status.textContent=text;status.className='msg'+(kind?' '+kind:'')}
-form.addEventListener('input',update);form.addEventListener('change',update);
+// A new edit after a sent letter takes the old «sent» line away.
+const edited=()=>{if(status.classList.contains('ok'))say('');update()};
+form.addEventListener('input',edited);form.addEventListener('change',edited);
 form.addEventListener('submit',async ev=>{
   ev.preventDefault();if(busy||!ready())return;
   const r=way(),body={key:val('key'),name:val('name'),community:val('community'),message:val('message'),reply:r,website:el.website.value};
