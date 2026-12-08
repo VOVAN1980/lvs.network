@@ -287,8 +287,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
       <div class="sec-h reveal"><h2>Contact us</h2></div>
       <div class="contact">
         <form class="form panel reveal" id="pform">
-          <label class="fl" for="f-key">Your public key from your LVS profile</label>
-          <input class="field" id="f-key" name="key" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Profile → “Copy public key”">
+          <label class="fl" for="f-key">Your cryptographic key from your LVS profile</label>
+          <input class="field" id="f-key" name="key" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Profile → Edit → “Cryptographic key”">
           <div class="two">
             <div><label class="fl" for="f-name">Name or organisation</label><input class="field" id="f-name" name="name" required maxlength="120" autocomplete="name" placeholder="Your name or community"></div>
             <div><label class="fl" for="f-comm">Your community or website (optional)</label><input class="field" id="f-comm" name="community" maxlength="200" autocomplete="url" placeholder="t.me/… or a link"></div>
@@ -341,7 +341,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
 const lang=document.documentElement.lang==='ru'?'ru':'en';
 const T={
   sent:{app:'Message sent. The answer will come to the LVS app.',telegram:'Message sent. The answer will come to your Telegram.',email:'Message sent. The answer will come to your email.'},
-  err:{unknown_key:'There is no such key in LVS. Copy it in the app: Profile → “Copy public key”.',
+  err:{unknown_key:'There is no such key in LVS. Copy it in the app: Profile → Edit → “Cryptographic key”.',
     email_mismatch:'This email does not match the email of your LVS account.',
     no_telegram:'No Telegram is linked to your account. Confirm your number through the @LVSNetworkBot bot or choose another option.',
     too_many:'Too many messages. Please try again later.'},

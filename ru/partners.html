@@ -286,8 +286,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
       <div class="sec-h reveal"><h2>Связаться с нами</h2></div>
       <div class="contact">
         <form class="form panel reveal" id="pform">
-          <label class="fl" for="f-key">Ваш публичный ключ из профиля LVS</label>
-          <input class="field" id="f-key" name="key" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Профиль → «Скопировать публичный ключ»">
+          <label class="fl" for="f-key">Ваш криптографический ключ из профиля LVS</label>
+          <input class="field" id="f-key" name="key" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Профиль → Изменить → «Криптографический ключ»">
           <div class="two">
             <div><label class="fl" for="f-name">Имя или название</label><input class="field" id="f-name" name="name" required maxlength="120" autocomplete="name" placeholder="Ваше имя или сообщество"></div>
             <div><label class="fl" for="f-comm">Ваше сообщество или сайт (по желанию)</label><input class="field" id="f-comm" name="community" maxlength="200" autocomplete="url" placeholder="t.me/… или ссылка"></div>
@@ -340,7 +340,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
 const lang=document.documentElement.lang==='ru'?'ru':'en';
 const T={
   sent:{app:'Сообщение отправлено. Ответ придёт в приложение LVS.',telegram:'Сообщение отправлено. Ответ придёт в ваш Telegram.',email:'Сообщение отправлено. Ответ придёт на вашу почту.'},
-  err:{unknown_key:'Такого ключа нет в LVS. Скопируйте его в приложении: Профиль → «Скопировать публичный ключ».',
+  err:{unknown_key:'Такого ключа нет в LVS. Скопируйте его в приложении: Профиль → Изменить → «Криптографический ключ».',
     email_mismatch:'Эта почта не совпадает с почтой вашего аккаунта LVS.',
     no_telegram:'К вашему аккаунту не привязан Telegram. Подтвердите номер через бота @LVSNetworkBot или выберите другой способ.',
     too_many:'Слишком много сообщений. Попробуйте позже.'},
