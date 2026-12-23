@@ -1,17 +1,18 @@
 {
   "version": 1,
   "android": {
-    "build": 1500,
+    "build": 1501,
     "name": "1.0.1",
-    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1/LVS-Android.apk",
-    "sha256": "a6b8ac2e82f01fad25ffe93a9aaacfefb4d973cca0330903fa6801bbd4e57b18",
-    "bytes": 177595083
+    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1-1501/LVS-Android.apk",
+    "sha256": "68ccf60af66e567e3eca2f61845bcb52df0a29546806b1078957c90334a08129",
+    "bytes": 177791691
   },
   "windows": {
-    "build": 1500,
+    "build": 1501,
     "name": "1.0.1",
-    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1/LVS-Windows-x64.zip",
-    "sha256": "dd394232110838e9a8165ae0856755b999c020f2b53b467aa00302338db45879",
-    "bytes": 275196316
+    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1-1501/LVS-Windows-x64.zip",
+    "sha256": "e48c16e5681832a2d35a8a3d1d8c4d233e6f8616dc22d17574fcbef28f07e3dd",
+    "bytes": 275291276,
+    "signature": "psO7A6PvH5QxBl+qB/ZAE5zE7WFoUbfloLs1q9RvU7WoIcwwUT4FdYalVCL/F/ffCRAWy/1bYcaNL9dahYQyLRGtWAsMQ8siZEB8/wnN4iFbZZdmb/2UJjszRiFzVNU/wbRl6CnvvLmPsKo/fkm7dDpCR4ZXZVFzbs4QdINFWpmIAU5ZQ9Q3OlHvKyLy6fh/HEOg55Pq6ByDIgvC8rd/nGjkA9H4N7RZbtfHLeAbiTytZvKWA+Dln0jBVkJn0N2kIYtL1YBQ49Ev18T3n1tmJKHlnXbucv82ykdNTYiqtY+vWatJw2UeQzaAxcJ3jnsyoY2MgafEGLTUEoJ3kkV9sll+NHCRL1hA51XTebkN8ZaC8E/IaYOI8/mpaV5n5PQah0INpnr0lmBlXl5C+AnjqZywZvLGa8MsYJ257a+/ISHZ9sdTaVJfdQDVy09pbEyxGZjovZM/Cbf2y+aU5od+0vQUMsqy3PgGB9xgE84AOOZ0pKHlA5EfeDJUoCtW0epS466krrtFZ2JQ+eCS9Au2uUqRuVqbIEzwr5G8ziPnwUam9WIJQtxNiModb4UmGiVxW7EoRW7F7oiNQhVM2g5xkVH9DE67r+uxFYqHZu7yxDV5pjANoG2aGIY2wYQcDY6lllowUBtAYFn5AVKCqsj0IHzEwY8pjnh0nr+vk3FL6Po="
   }
 }
