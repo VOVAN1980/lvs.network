@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "android": {
+    "build": 1490,
+    "name": "1.0.0",
+    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.0/LVS-Android.apk",
+    "sha256": "be7b9eb4affe6be6cf3d9c25ec31d081adab30325e8978ab96eacddd05127e62",
+    "bytes": 177594627
+  },
+  "windows": {
+    "build": 1490,
+    "name": "1.0.0",
+    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.0/LVS-Windows-x64.zip",
+    "sha256": "184db6a18b7a4925718d0da1dcc1c4c2c5c59bcb7d1ed773540beb80e60bae93",
+    "bytes": 275186824
+  }
+}
