@@ -206,12 +206,12 @@ const WORDS={
 ru:{all:'Все',general:'Общее',questions:'Вопросы',tasks:'Задания',ideas:'Идеи',loading:'Загрузка…',
 failed:'Форум сейчас недоступен. Попробуйте позже.',none:'Тем пока нет. Первую можно создать в приложении.',more:'Показать ещё',
 back:'Все темы',closed:'закрыта',closedNote:'Тема закрыта, новые ответы не принимаются.',replyNote:'Писать могут только участники LVS: через Telegram или приложение.',
-reply:'Ответить в приложении',staff:'Администрация LVS',missing:'Такой темы нет.',now:'только что',min:' мин назад',hour:' ч назад',day:' дн назад',
+reply:'Ответить в приложении',staff:'Администрация LVS',member:'Участник LVS',missing:'Такой темы нет.',now:'только что',min:' мин назад',hour:' ч назад',day:' дн назад',
 created:'Создана',subs:'Подписчики',find:'Поиск по форуму',nothing:'Ничего не найдено',alike:'Похожие темы'},
 en:{all:'All',general:'General',questions:'Questions',tasks:'Tasks',ideas:'Ideas',loading:'Loading…',
 failed:'The forum is unavailable right now. Please try later.',none:'No topics yet. The first one can be created in the app.',more:'Show more',
 back:'All topics',closed:'closed',closedNote:'This topic is closed to new replies.',replyNote:'Only LVS members can write: through Telegram or the app.',
-reply:'Reply in the app',staff:'LVS Administration',missing:'This topic does not exist.',now:'just now',min:' min ago',hour:' h ago',day:' d ago',
+reply:'Reply in the app',staff:'LVS Administration',member:'LVS member',missing:'This topic does not exist.',now:'just now',min:' min ago',hour:' h ago',day:' d ago',
 created:'Created',subs:'Subscribers',find:'Search the forum',nothing:'Nothing found',alike:'Similar topics'}};
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const RU={};document.querySelectorAll('[data-i]').forEach(e=>{if(!(e.dataset.i in RU))RU[e.dataset.i]=e.textContent});
@@ -304,7 +304,7 @@ function row(t){
   const main=el('div');main.append(el('b','',t.title));
   const meta=el('div','meta');
   if(t.pinned){const s=el('span');s.innerHTML=PIN;s.style.display='inline-flex';meta.append(s)}
-  meta.append(cat(t.category),el('span','',t.staff?w('staff'):t.author),subs(t.followers));
+  meta.append(cat(t.category),el('span','',w(t.staff?'staff':'member')),subs(t.followers));
   if(t.closed)meta.append(el('span','flag',w('closed')));
   main.append(meta);
   const count=Math.max(0,t.posts-1);const n=el('div','num');n.append(el('strong','',String(count)),document.createTextNode(repliesWord(count)));
@@ -359,7 +359,7 @@ async function showTopic(id){
   panel.replaceChildren();
   t.posts.forEach(p=>{
     const post=el('article','post'+(p.staff?' staff':''));
-    const who=el('div','who');who.append(el('b','',p.staff?w('staff'):p.author),el('span','',stamp(p.at)));
+    const who=el('div','who');who.append(el('b','',w(p.staff?'staff':'member')),el('span','',stamp(p.at)));
     post.append(who);
     if(p.body)post.append(el('div','text',p.body));
     // A photo the person attached; hidden with the message.
