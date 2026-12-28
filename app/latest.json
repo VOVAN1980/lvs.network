@@ -1,18 +1,18 @@
 {
   "version": 1,
   "android": {
-    "build": 1503,
+    "build": 1504,
     "name": "1.0.1",
-    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1-1503/LVS-Android.apk",
-    "sha256": "9b033c27c5e603d392c17178202d43ea4a3be08972a7feedf5836cf0ef1cdee2",
-    "bytes": 177972003
+    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1-1504/LVS-Android.apk",
+    "sha256": "e86c6c9690be0466a0cbe3180953178066e3617297169dc746785cbb5a820032",
+    "bytes": 178709465
   },
   "windows": {
-    "build": 1503,
+    "build": 1504,
     "name": "1.0.1",
-    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1-1503/LVS-Windows-x64.zip",
-    "sha256": "f993b1d37bec5a0099b05a8700c36854ae56c21983c6a1b4d33be31a447ed5b5",
-    "bytes": 275378230,
-    "signature": "llXplkL1QgirEhw3olua5MLaDWwCdG4j5/tPlxSGIehxj83oJtzUUKpp6XgnWV5wYlTHiT2sHn9d1LhNvRKeJnAgC4Kda9pdCBtQUeddVBS009fEb6PYzipPmJOdqCRjWCYN6p9pkdl0kB4szcsb45NI61oODzt5hxwmR73iuxONRnpqLCKjXKvdWRdgOAChyXeJZpxo4k0nBF4ZtSC1ONsBA/aR/NT9rXbA2jJX1SDIh7orvSxbzSWKNP5Lk+3ARiU4ZtTxKuJDC/zpPviZpVbp1X7IAHevta4j5cbALmgqjH0EPRDU9wpPtv806H2y79i5xvfjEUUb0UVb2B4tqtsnLMNmHcrvPCXynOfzoDCgLpT0I6mO00RGnkNMj7V2jP1XMwv5W3MhmOsIJ4NYovqgZdzjLZURIubJjZXsTjfY5PuiMNjKWbEu0WqONaQdbXhLMd90bdQOrUCyoCRyfEVMZccFTVhv6BLSM3vgb/Z9y4jr5P3lJJXfvnClxXbY+ReLncM2NgZNyAMCcdZFwWQkzASsDorzBTTnUUqsoA1isWv9UAjTm6SIBLHBkE7dDLB64K426FwCpb0jzfPaiT9GecZxEEm0bmiumXMkxdoSg0hMCU4n3WugypaPfLkoWDJiNE2IE3FMN0/XRoQIJ/xLs/u6bBpeT1oHIBApMgI="
+    "url": "https://github.com/VOVAN1980/lvs-core/releases/download/v1.0.1-1504/LVS-Windows-x64.zip",
+    "sha256": "053db4dc4b189abd64d0dc6a2c12e812adad231bc288fdf71117aad7ac3a5890",
+    "bytes": 275680687,
+    "signature": "X1vRG7wwWru8sqtniIUejG8nGdZBizIw9tMpJy+aIwYXrcegEManVeTSAb0yRAVRXs8tzPe2M/+zd1yS7TMrCHKg3bR6ZjinI5uFkdVSCIGDn4kyEfjKZLVDQYKkzP4lVCmEzaJEWw4bcQAdDOFFKqAS/pHPYTsyEY/5Qly0oC/1h//oeKXSyeSct5Wf7z5Sabqu3gKfzrK/LQeDeP8amqhhOyTBlP0gVFvN8XJfZiRZsdVwRykgjYozjbK1SaxC0G/P9Ghu5z1qg5lVg4UWx7G6qXKkRCDPWfcz1rvsTwzHdT8UZxIgvedzxvrhFwxIMwzQlCTX+Fzg6dF6ziFbh3ds2Hs4fPTmPdcSQHLjG1bvihWVpABr4rt9Iudzpjyc7UEm6ZrJB052b3FwRNIXW7hQIbuxeKOItyVyAakfnsJrR3T8kOTMAAdD3J2x/9dFERv7WPUyTIQ8VcpNvMxXgEk5KsoKtDN2tMjeeXeLB5XXizZshO511SB/gi3lj98PIjoH143X+2s76hAxlKlD6cASnbiDrleQgFLc8tuiVi4IKJAW62qbxQC0NF/Bhwg9Paxb+n8K2O34IBcUpxqNH5LrAOLLYY13FEv2sWAwu1RfznUMg6VyGJbizUgbtGGwqfPK15tFYXYRIib42YctgWUZZJ52Y21UyafL6KQRQyY="
   }
 }
